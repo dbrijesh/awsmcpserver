@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "schema-files-kb": {
+      "command": "python",
+      "args": ["C:/Users/pc/Documents/awsmcp/mcp/samples/mcp-integration-with-kb/custom-mcp-servers/kb-schema-files-server/server.py"],
+      "env": {
+        "PYTHONPATH": "C:/Users/pc/Documents/awsmcp/mcp/samples/mcp-integration-with-kb/custom-mcp-servers",
+        "AWS_PROFILE": "brijesh",
+        "AWS_REGION": "us-east-1"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
